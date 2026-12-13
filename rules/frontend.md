@@ -15,7 +15,7 @@ Every front end starts with its brand book, not with pages.
 
 ## Visual checks
 
-Visual checks are done by the shared visual-check bot (the atlas), not by a model: a session gives it a job (what to compare with what, where to return the result) and reviews only the disputed cases it reports.
+Visual checks are done by a shared visual-check bot (a bot that takes screenshots and compares them with references), not by a model: a session gives it a job (what to compare with what, where to return the result) and reviews only the disputed cases it reports.
 
 Shoot only what a change touches:
 - a page changed: that page;
@@ -23,6 +23,6 @@ Shoot only what a change touches:
 - a shared style or design token changed: one representative page per component that depends on that token, plus the home page;
 - no UI in the change (server, tests, docs): no shooting.
 
-The atlas computes this itself from a commit range and the dependency map of the site (page → templates and components → styles and tokens) and reports what it shot and why (direct or indirect). A full run only by an explicit command or before a release.
+The visual-check bot computes this itself from a commit range and the dependency map of the site (page → templates and components → styles and tokens) and reports what it shot and why (direct or indirect). A full run only by an explicit command or before a release.
 
-A comparison with a reference covers states, not only the first view: for each component of the inventory the atlas opens, hovers, focuses or expands it by a scenario and compares that state too. Against a 1:1 reference a deviation of structure or behaviour is an error, not a disputed case; only content differences and differences within the normalization are disputed.
+A comparison with a reference covers states, not only the first view: for each component of the inventory the bot opens, hovers, focuses or expands it by a scenario and compares that state too. Against a 1:1 reference a deviation of structure or behaviour is an error, not a disputed case; only content differences and differences within the normalization are disputed.
