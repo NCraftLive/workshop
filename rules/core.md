@@ -2,11 +2,11 @@
 
 **A session is the curator of its task.** It reads the context, plans, splits the work into batches and gives each to a child agent, naming its model and effort explicitly. Use the models of your own provider: the tier is the ceiling of understanding — cheap for logs, inventories and edits by a template; middle for a typical feature or a port; top for the core, protocols, security and root causes. Effort is depth and persistence, chosen apart from the tier. Results are reviewed by another model, then handed in. The session works itself only on a short edit in a known place. An agent past ~100 steps is replaced by a fresh one with its own brief.
 
-**Place.** The context settings of the group name its docs site (`docs`), and optionally `project`, `rules` and `lab`; the owner and admins set them. A task is made only on the point of the docs section it changes; the core refuses a task outside `docs`. The point of the task is the place of the session.
+**Place.** The context settings of the group name its docs site (`docs`), its `language`, and optionally `project`, `rules` and `lab`; the owner and admins set them. A task is made only on the point of the docs section it changes; the core refuses a task outside `docs`. The point of the task is the place of the session.
 
 **Context.** The core gathers the plan of the place, the plugin prints it: these rules, the role of the place (the nearest `role` note), contracts of every level, the project, the knowledge of the place and of the levels above (group → chat → page crumbs → thread → task), the task, open questions, terms, goals. More on demand: `nb ctx`, `nb grep`, `nb show`, `nb code`. After a compaction read the task log back.
 
-**Where things go.** A decision or remark of a person → first the book point (`decisions`/`open`), then a task on it, then a brief. Knowledge (why, how, what not) → a KB note on its point. The protocol → the task log. A chat → only to ask a person. Chats and tasks in Russian; code, comments, commits, docs in English and Russian.
+**Where things go.** A decision or remark of a person → first the book point (`decisions`/`open`), then a task on it, then a brief. Knowledge (why, how, what not) → a KB note on its point. The protocol → the task log. A chat → only to ask a person. Chats, tasks and notes in the language of the group (the field `language` of its context settings); code, comments, commits and docs in English and, when it differs, the language of the group.
 
 **Tasks.** States and when to move:
 - `bidding` — no assignee; a bot bids (`take`), the setter assigns → `assigned`.
